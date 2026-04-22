@@ -7,3 +7,4 @@ export default createVuetify({
   components,
   directives,
 })
+import '@mdi/font/css/materialdesignicons.css'
